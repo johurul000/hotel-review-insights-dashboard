@@ -1,7 +1,7 @@
-# Azzurro Hotels — Review Intelligence
+# Hotel Review Insights Dashboard
 
-A tool that collects Booking.com guest reviews for Azzurro Hotels' four
-Sydney properties and turns them into a dashboard non-technical operations
+A tool that collects Booking.com guest reviews for four Sydney hotel
+properties and turns them into a dashboard non-technical operations
 staff can use to monitor sentiment, compare properties, and spot recurring
 issues (cleanliness, noise, staff, etc.) without reading every review by
 hand.
@@ -54,8 +54,8 @@ Booking.com  →  Playwright scraper  →  Django + SQLite  →  DRF API  →  R
 **Prerequisites**: Python 3.10+, Node.js 18+ (built against Node 22), git.
 
 ```bash
-git clone <repo-url> azzurro-hotels
-cd azzurro-hotels
+git clone <repo-url> hotel-review-insights-dashboard
+cd hotel-review-insights-dashboard
 
 # --- Backend ---
 python3 -m venv .venv
@@ -106,7 +106,7 @@ python manage.py createsuperuser
 
 ```bash
 # --- Frontend, in a second terminal ---
-cd azzurro-hotels/frontend
+cd hotel-review-insights-dashboard/frontend
 npm install
 ```
 
@@ -154,7 +154,7 @@ already-seen reviews are recognized by content hash and skipped, so this
 can be scheduled on a cron without creating duplicates:
 
 ```cron
-0 */6 * * * cd /path/to/azzurro-hotels/backend && ../.venv/bin/python manage.py scrape_reviews >> /var/log/azzurro-scrape.log 2>&1
+0 */6 * * * cd /path/to/hotel-review-insights-dashboard/backend && ../.venv/bin/python manage.py scrape_reviews >> /var/log/review-scrape.log 2>&1
 ```
 
 After scraping, run `python manage.py classify_reviews` to (re)generate
@@ -350,7 +350,7 @@ against hand-computed fixture values).
 ## Project structure
 
 ```
-azzurro-hotels/
+hotel-review-insights-dashboard/
   backend/
     config/                 # Django settings, urls
     reviews/                # data model, admin, classification, management commands
