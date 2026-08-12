@@ -1,0 +1,5 @@
+Django==5.2.17
+python-dotenv==1.2.2
+playwright==1.55.0
+djangorestframework==3.18.0
+django-cors-headers==4.9.0

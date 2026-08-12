@@ -1,0 +1,141 @@
+.review-feed {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  margin-bottom: 24px;
+}
+
+.review-feed__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 12px;
+}
+
+.review-feed__title {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.review-feed__count {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.review-feed__list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.review-card {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px 14px;
+}
+
+.review-card__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.review-card__meta {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.review-card__meta strong {
+  color: var(--text-primary);
+}
+
+.review-card__score {
+  font-weight: 700;
+  font-size: 14px;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: var(--gridline);
+  color: var(--text-primary);
+}
+
+.review-card__text {
+  font-size: 13.5px;
+  color: var(--text-secondary);
+  margin: 4px 0;
+  line-height: 1.4;
+}
+
+.review-card__text.positive::before {
+  content: "+ ";
+  color: var(--success-text);
+  font-weight: 700;
+}
+
+.review-card__text.negative::before {
+  content: "− ";
+  color: var(--danger-text);
+  font-weight: 700;
+}
+
+.review-card__topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.review-card__topic-tag {
+  font-size: 11px;
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-weight: 600;
+}
+
+.review-card__topic-tag.positive {
+  background: color-mix(in srgb, var(--good) 18%, transparent);
+  color: var(--success-text);
+}
+
+.review-card__topic-tag.negative {
+  background: color-mix(in srgb, var(--critical) 15%, transparent);
+  color: var(--danger-text);
+}
+
+.review-feed__pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.review-feed__pagination button {
+  border: 1px solid var(--axis);
+  background: var(--surface-raised);
+  color: var(--text-primary);
+  border-radius: 6px;
+  padding: 6px 14px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.review-feed__pagination button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.review-feed__pagination span {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.review-feed__empty {
+  padding: 30px 0;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 14px;
+}

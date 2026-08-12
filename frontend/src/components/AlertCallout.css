@@ -1,0 +1,33 @@
+.alert-callout {
+  border: 1px solid var(--critical);
+  background: color-mix(in srgb, var(--critical) 10%, var(--surface));
+  border-radius: var(--radius);
+  padding: 14px 18px;
+  margin-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.alert-callout__title {
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.alert-callout__icon {
+  color: var(--critical);
+}
+
+.alert-callout__item {
+  font-size: 14px;
+  color: var(--text-secondary);
+  padding-left: 22px;
+}
+
+.alert-callout__item strong {
+  color: var(--text-primary);
+}
